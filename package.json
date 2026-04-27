@@ -1,0 +1,17 @@
+{
+  "name": "max-discord-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "@google/genai": "^1.50.1",
+    "discord.js": "^14.26.3"
+  }
+}
